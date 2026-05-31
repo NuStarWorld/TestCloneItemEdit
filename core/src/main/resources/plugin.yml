@@ -1,0 +1,15 @@
+#file: noinspection PluginYml
+
+name: ${name}
+main: ${group}.${name}
+version: "${version}"
+author: "${author}"
+commands:
+  testclone:
+    description: 测试克隆手持物品
+    usage: "/testclone"
+    permission: testcloneitemedit.command.testclone
+permissions:
+  testcloneitemedit.command.testclone:
+    description: 允许使用测试克隆手持物品命令
+    default: true
